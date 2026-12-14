@@ -1,0 +1,11 @@
+# Videolar siteye dahil edilmez
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.webm
+*.m4v
+*.3gp
+.DS_Store
+__pycache__/
